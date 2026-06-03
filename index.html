@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="es-PY">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cellsavers | Servicio técnico de celulares en Capiatá y San Lorenzo</title>
+  <meta name="description" content="Cellsavers, servicio técnico de celulares en Capiatá/Kennedy y San Lorenzo/Barcequillo. Diagnóstico claro para reparación de pantallas, batería, carga, periféricos y software básico." />
+  <meta name="keywords" content="servicio técnico de celulares en Capiatá, servicio técnico de celulares en San Lorenzo, reparación de pantallas, batería, carga, software básico, Barcequillo, Kennedy, Cellsavers Paraguay" />
+  <meta name="author" content="Cellsavers" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://knotbileg3.github.io/cellsavers-web-v5-final/" />
+
+  <meta property="og:title" content="Cellsavers | Servicio técnico de celulares" />
+  <meta property="og:description" content="¿Tu celular falló? En Cellsavers lo reviso y te digo qué solución tiene." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://knotbileg3.github.io/cellsavers-web-v5-final/" />
+  <meta property="og:image" content="https://knotbileg3.github.io/cellsavers-web-v5-final/assets/img/logo.jpg" />
+  <meta property="og:locale" content="es_PY" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cellsavers | Servicio técnico de celulares" />
+  <meta name="twitter:description" content="Diagnóstico claro para pantalla, carga, batería, periféricos y software básico en Capiatá y San Lorenzo." />
+  <meta name="twitter:image" content="https://knotbileg3.github.io/cellsavers-web-v5-final/assets/img/logo.jpg" />
+
+  <meta name="theme-color" content="#e50914" />
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..700,0..1,-50..200" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Cellsavers Servicio Técnico",
+    "description": "Servicio técnico de celulares en Capiatá/Kennedy y San Lorenzo/Barcequillo. Diagnóstico para pantalla, carga, batería, periféricos y software básico.",
+    "image": "https://knotbileg3.github.io/cellsavers-web-v5-final/assets/img/logo.jpg",
+    "logo": "https://knotbileg3.github.io/cellsavers-web-v5-final/assets/img/logo.jpg",
+    "url": "https://knotbileg3.github.io/cellsavers-web-v5-final/",
+    "telephone": "+595993514779",
+    "priceRange": "Gs. 50.000 - consultar",
+    "areaServed": [
+      "Capiatá",
+      "Kennedy",
+      "San Lorenzo",
+      "Barcequillo",
+      "Paraguay"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Capiatá y San Lorenzo",
+      "addressRegion": "Central",
+      "addressCountry": "PY"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/cellsaverspy"
+    ],
+    "makesOffer": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Diagnóstico de celulares"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Reparación de pantalla e imagen"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Revisión de carga y batería"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Software básico para celulares"}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="barra-progreso" aria-hidden="true"><span></span></div>
+
+  <div class="precarga" id="precarga" aria-hidden="true">
+    <div class="tarjeta-precarga">
+      <img src="assets/img/logo.jpg" alt="Cellsavers" />
+      <p>Preparando la atención...</p>
+    </div>
+  </div>
+
+  <header class="cabecera" id="inicio">
+    <div class="franja-superior">
+      <div class="contenedor franja-contenido">
+        <p><span class="material-symbols-rounded">workspace_premium</span> Garantía escrita</p>
+        <p><span class="material-symbols-rounded">pin_drop</span> Capiatá/Kennedy · San Lorenzo/Barcequillo</p>
+        <a href="https://wa.me/595993514779?text=Hola%20Cellsavers%2C%20quiero%20pedir%20diagn%C3%B3stico" target="_blank" rel="noopener"><span class="material-symbols-rounded">chat</span> WhatsApp 0993 514 779</a>
+      </div>
+    </div>
+
+    <nav class="navegacion contenedor" aria-label="Navegación principal">
+      <a class="marca" href="#inicio" aria-label="Ir al inicio de Cellsavers">
+        <img src="assets/img/logo.jpg" alt="Logo Cellsavers" />
+        <span>
+          <strong>Cellsavers</strong>
+          <small>Interpretando tus ganas de conectarte!</small>
+        </span>
+      </a>
+
+      <button class="boton-menu" id="botonMenu" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="menu-principal" id="menuPrincipal">
+        <a href="#inicio"><span class="material-symbols-rounded">home</span>Inicio</a>
+        <a href="#servicios"><span class="material-symbols-rounded">construction</span>Servicios</a>
+        <a href="#diagnostico"><span class="material-symbols-rounded">assignment</span>Diagnóstico</a>
+        <a href="#garantia"><span class="material-symbols-rounded">verified_user</span>Garantía</a>
+        <a href="#contacto"><span class="material-symbols-rounded">support_agent</span>Contacto</a>
+      </div>
+
+      <a class="boton-navegacion efecto-magnetico" href="#diagnostico">
+        <img src="assets/icons/whatsapp-green.png" alt="WhatsApp" />
+        <span>Pedir diagnóstico</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seccion heroe" aria-label="Presentación de Cellsavers">
+      <div class="lineas-fondo" aria-hidden="true"></div>
+      <div class="circulo circulo-rojo" aria-hidden="true"></div>
+      <div class="circulo circulo-gris" aria-hidden="true"></div>
+
+      <div class="contenedor grilla-heroe">
+        <div class="texto-heroe revelar">
+          <div class="logo-heroe">
+            <img src="assets/img/logo.jpg" alt="Cellsavers Servicio Técnico" />
+            <span aria-hidden="true"></span>
+          </div>
+
+          <p class="etiqueta"><span class="material-symbols-rounded">bolt</span> Servicio técnico de celulares</p>
+          <h1>¿Tu celular falló? En Cellsavers lo reviso y te digo qué solución tiene.</h1>
+          <p class="subtitulo-heroe">Te doy diagnóstico claro para problemas de pantalla, carga, batería, periféricos y software básico. Atiendo en Capiatá/Kennedy y San Lorenzo/Barcequillo, con opción de delivery según la zona.</p>
+          <p class="eslogan">Interpretando tus ganas de conectarte!</p>
+
+          <div class="acciones-heroe">
+            <a class="boton primario efecto-magnetico" href="#diagnostico"><span class="material-symbols-rounded">send</span>Enviar caso por WhatsApp</a>
+            <a class="boton secundario" href="#servicios"><span class="material-symbols-rounded">grid_view</span>Ver servicios</a>
+          </div>
+
+          <div class="confianza-rapida" aria-label="Puntos rápidos de confianza">
+            <article>
+              <span class="material-symbols-rounded">description</span>
+              <strong>Garantía escrita</strong>
+              <small>Con términos claros.</small>
+            </article>
+            <article>
+              <span class="material-symbols-rounded">price_check</span>
+              <strong>Costo avisado</strong>
+              <small>Antes de tocar el equipo.</small>
+            </article>
+            <article>
+              <span class="material-symbols-rounded">schedule</span>
+              <strong>24/6</strong>
+              <small>Atención por WhatsApp.</small>
+            </article>
+          </div>
+        </div>
+
+        <div class="visual-heroe revelar demora-1">
+          <div class="marco-imagen tarjeta-inclinable">
+            <div class="chip-estado"><span></span> Respuesta clara</div>
+            <img src="assets/img/hero.png" alt="Cliente consultando servicio técnico de celulares por WhatsApp" />
+            <div class="tarjeta-flotante tarjeta-pantalla"><span class="material-symbols-rounded">touch_app</span>Pantalla y táctil</div>
+            <div class="tarjeta-flotante tarjeta-carga"><span class="material-symbols-rounded">battery_charging_full</span>Carga y batería</div>
+            <div class="tarjeta-flotante tarjeta-garantia"><span class="material-symbols-rounded">security</span>Garantía escrita</div>
+          </div>
+          <div class="marcas-mini" aria-label="Marcas de celulares atendidas">
+            <span>Samsung</span><span>Xiaomi</span><span>Apple</span><span>Huawei</span><span>Motorola</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="banda-confianza">
+      <div class="contenedor tarjetas-banda">
+        <article class="revelar">
+          <span class="material-symbols-rounded">psychology_alt</span>
+          <div>
+            <strong>Antes de reparar, te explico.</strong>
+            <p>No prometo milagros: reviso el problema y te doy una respuesta clara.</p>
+          </div>
+        </article>
+        <article class="revelar demora-1">
+          <span class="material-symbols-rounded">paid</span>
+          <div>
+            <strong>Te aviso el costo.</strong>
+            <p>No toco el celular sin que sepas qué se hará y cuánto puede salir.</p>
+          </div>
+        </article>
+        <article class="revelar demora-2">
+          <span class="material-symbols-rounded">handshake</span>
+          <div>
+            <strong>Si no realizo el servicio, te oriento.</strong>
+            <p>Cuando hace falta otra intervención, te aviso y puedo orientarte con colegas.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion servicios" id="servicios">
+      <div class="contenedor">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta"><span class="material-symbols-rounded">build_circle</span> Servicios principales</p>
+          <h2>Te ayudo con fallas comunes, sin prometer imposibles.</h2>
+          <p>En Cellsavers reviso el caso, te explico la falla probable y te oriento con la solución más razonable según el modelo y la disponibilidad del repuesto.</p>
+        </div>
+
+        <div class="grilla-servicios">
+          <article class="tarjeta-servicio revelar tarjeta-inclinable">
+            <span class="material-symbols-rounded icono-servicio">phone_iphone</span>
+            <h3>Pantalla e imagen</h3>
+            <p>Reviso pantallas rotas, táctil que no responde, líneas, manchas, brillo bajo o imagen negra.</p>
+            <a href="#diagnostico">Consultar pantalla <span class="material-symbols-rounded">arrow_forward</span></a>
+          </article>
+          <article class="tarjeta-servicio revelar demora-1 tarjeta-inclinable">
+            <span class="material-symbols-rounded icono-servicio">power</span>
+            <h3>Carga y energía</h3>
+            <p>Analizo fallas de carga lenta, falso contacto, puerto dañado, módulo de carga o equipo que no enciende.</p>
+            <a href="#diagnostico">Consultar carga <span class="material-symbols-rounded">arrow_forward</span></a>
+          </article>
+          <article class="tarjeta-servicio revelar demora-2 tarjeta-inclinable">
+            <span class="material-symbols-rounded icono-servicio">battery_full</span>
+            <h3>Batería</h3>
+            <p>Te oriento si el celular se descarga rápido, se apaga solo o necesita cambio de batería.</p>
+            <a href="#diagnostico">Consultar batería <span class="material-symbols-rounded">arrow_forward</span></a>
+          </article>
+          <article class="tarjeta-servicio revelar tarjeta-inclinable">
+            <span class="material-symbols-rounded icono-servicio">settings_input_component</span>
+            <h3>Periféricos</h3>
+            <p>Reviso parlante, micrófono, cámara, botones, flex, vibrador y auricular interno.</p>
+            <a href="#diagnostico">Consultar periférico <span class="material-symbols-rounded">arrow_forward</span></a>
+          </article>
+          <article class="tarjeta-servicio revelar demora-1 tarjeta-inclinable">
+            <span class="material-symbols-rounded icono-servicio">data_object</span>
+            <h3>Software básico</h3>
+            <p>Trabajo formateo, limpieza, actualización, configuración inicial y soporte básico permitido.</p>
+            <a href="#diagnostico">Consultar software <span class="material-symbols-rounded">arrow_forward</span></a>
+          </article>
+          <article class="tarjeta-servicio revelar demora-2 tarjeta-inclinable">
+            <span class="material-symbols-rounded icono-servicio">troubleshoot</span>
+            <h3>Diagnóstico general</h3>
+            <p>Si no sabés qué tiene, enviame marca, modelo, síntomas y fotos o video para orientarte mejor.</p>
+            <a href="#diagnostico">Pedir diagnóstico <span class="material-symbols-rounded">arrow_forward</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion precios" id="precios">
+      <div class="contenedor grilla-precios">
+        <div class="encabezado-seccion alineado-izquierda revelar">
+          <p class="etiqueta"><span class="material-symbols-rounded">receipt_long</span> Precios orientativos</p>
+          <h2>Cotización aproximada, sin trampas.</h2>
+          <p>Los precios son orientativos. El costo final depende del modelo, disponibilidad del repuesto, calidad elegida y diagnóstico del equipo.</p>
+          <a class="boton primario" href="#diagnostico"><span class="material-symbols-rounded">chat</span>Cotizar por WhatsApp</a>
+        </div>
+
+        <div class="panel-precios revelar demora-1">
+          <article><span class="material-symbols-rounded">search</span><strong>Diagnóstico inicial</strong><b>Consultar</b></article>
+          <article><span class="material-symbols-rounded">phone_iphone</span><strong>Pantalla y módulo</strong><b>Desde Gs. 120.000*</b></article>
+          <article><span class="material-symbols-rounded">battery_charging_full</span><strong>Batería</strong><b>Desde Gs. 90.000*</b></article>
+          <article><span class="material-symbols-rounded">usb</span><strong>Módulo de carga</strong><b>Desde Gs. 80.000*</b></article>
+          <article><span class="material-symbols-rounded">memory</span><strong>Software básico</strong><b>Desde Gs. 50.000*</b></article>
+          <small>*Referencias generales. La cotización real se confirma después de revisar modelo, falla, repuesto y disponibilidad.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion diagnostico" id="diagnostico">
+      <div class="contenedor grilla-formulario">
+        <div class="texto-formulario revelar">
+          <p class="etiqueta"><span class="material-symbols-rounded">assignment</span> Diagnóstico por WhatsApp</p>
+          <h2>Completá los datos y enviá el caso armado por WhatsApp.</h2>
+          <p>El formulario no guarda datos en una base. Solo prepara un mensaje ordenado para que puedas enviarlo directo al WhatsApp de Cellsavers.</p>
+          <div class="consejos-envio">
+            <span><span class="material-symbols-rounded">badge</span> Marca y modelo</span>
+            <span><span class="material-symbols-rounded">photo_camera</span> Fotos o video</span>
+            <span><span class="material-symbols-rounded">pin_drop</span> Zona de entrega</span>
+          </div>
+          <div class="alerta-mini">
+            <img src="assets/icons/whatsapp-green.png" alt="WhatsApp" />
+            <div>
+              <strong>Más rápido si enviás fotos.</strong>
+              <p>Mostrá el problema, el modelo y cualquier daño visible.</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="formulario-diagnostico revelar demora-1" id="formularioDiagnostico">
+          <div class="encabezado-formulario">
+            <span class="material-symbols-rounded">mobile_friendly</span>
+            <div>
+              <strong>Solicitud de diagnóstico</strong>
+              <small>Campos simples, mensaje claro.</small>
+            </div>
+          </div>
+
+          <div class="fila-campos">
+            <label>Nombre
+              <input type="text" id="nombreCliente" placeholder="Ej.: Laura" required />
+            </label>
+            <label>Marca
+              <select id="marcaEquipo" required>
+                <option value="">Elegí marca</option>
+                <option>Samsung</option>
+                <option>Xiaomi</option>
+                <option>Apple / iPhone</option>
+                <option>Huawei</option>
+                <option>Motorola</option>
+                <option>Otra marca</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="fila-campos">
+            <label>Modelo
+              <input type="text" id="modeloEquipo" placeholder="Ej.: Redmi Note 11" required />
+            </label>
+            <label>Zona
+              <select id="zonaCliente" required>
+                <option value="">Elegí zona</option>
+                <option>Capiatá / Kennedy</option>
+                <option>San Lorenzo / Barcequillo</option>
+                <option>Otra zona</option>
+                <option>Quiero consultar delivery</option>
+              </select>
+            </label>
+          </div>
+
+          <label>Servicio solicitado
+            <select id="servicioSolicitado" required>
+              <option value="">Elegí servicio</option>
+              <option>Pantalla e imagen</option>
+              <option>Carga y energía</option>
+              <option>Batería</option>
+              <option>Periféricos</option>
+              <option>Software básico</option>
+              <option>Diagnóstico general</option>
+            </select>
+          </label>
+
+          <label>Problema del celular
+            <textarea id="problemaEquipo" rows="4" placeholder="Contá qué le pasa, desde cuándo y si recibió golpe, agua o reparación previa." required></textarea>
+          </label>
+
+          <div class="fila-campos">
+            <label>¿Tenés fotos o videos?
+              <select id="multimediaCliente" required>
+                <option>Sí, los enviaré después del mensaje</option>
+                <option>No tengo fotos/videos</option>
+                <option>Puedo sacar fotos ahora</option>
+              </select>
+            </label>
+            <label>Comentario adicional
+              <input type="text" id="comentarioAdicional" placeholder="Ej.: necesito delivery" />
+            </label>
+          </div>
+
+          <label class="linea-confirmacion">
+            <input type="checkbox" id="aceptaCondiciones" required />
+            <span>Entiendo que la cotización final depende del diagnóstico real y la disponibilidad del repuesto.</span>
+          </label>
+
+          <button class="boton primario completo efecto-magnetico" type="submit">
+            <img src="assets/icons/whatsapp-green.png" alt="WhatsApp" />
+            Enviar caso por WhatsApp
+          </button>
+          <small class="nota-formulario">Se abrirá WhatsApp con el mensaje preparado. No se envía nada automáticamente.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="seccion proceso" id="proceso">
+      <div class="contenedor">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta"><span class="material-symbols-rounded">route</span> Proceso claro</p>
+          <h2>Desde el primer mensaje sabés qué hacer.</h2>
+        </div>
+        <div class="grilla-proceso">
+          <article class="revelar"><span>01</span><i class="material-symbols-rounded">send</i><h3>Enviás el caso</h3><p>Mandás marca, modelo, problema, zona y fotos o video si tenés.</p></article>
+          <article class="revelar demora-1"><span>02</span><i class="material-symbols-rounded">plagiarism</i><h3>Reviso la información</h3><p>Analizo la falla probable y te pido detalles si hace falta.</p></article>
+          <article class="revelar demora-2"><span>03</span><i class="material-symbols-rounded">request_quote</i><h3>Te aviso el costo</h3><p>Antes de tocar el equipo, te explico qué se puede hacer y cuánto puede salir.</p></article>
+          <article class="revelar demora-3"><span>04</span><i class="material-symbols-rounded">verified_user</i><h3>Entrego con prueba</h3><p>Al finalizar, se prueba el servicio realizado y se entrega garantía escrita si aplica.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion garantia" id="garantia">
+      <div class="contenedor grilla-garantia">
+        <article class="tarjeta-real revelar">
+          <img src="assets/img/carlos-riveros.jpg" alt="Atención técnica responsable en Cellsavers" />
+          <div>
+            <p class="etiqueta"><span class="material-symbols-rounded">person_pin</span> Atención real</p>
+            <h2>En Cellsavers tenés atención directa.</h2>
+            <p>Te doy una explicación clara y una respuesta real sobre tu equipo antes de dejarlo para reparación.</p>
+            <small>Atención técnica: Carlos Riveros.</small>
+          </div>
+        </article>
+
+        <article class="tarjeta-garantia revelar demora-1">
+          <p class="etiqueta"><span class="material-symbols-rounded">workspace_premium</span> Garantía escrita</p>
+          <h2>Garantía clara, sin letra chica escondida.</h2>
+          <div class="cajas-garantia">
+            <div><strong>10 días</strong><small>Software básico y diagnóstico aplicado.</small></div>
+            <div><strong>30 días</strong><small>Repuestos instalados, según condición y disponibilidad.</small></div>
+          </div>
+          <p>La garantía aplica al servicio realizado y al repuesto instalado. No cubre golpes, humedad, manipulación posterior, fallas ajenas al trabajo o daños previos no declarados.</p>
+        </article>
+
+        <article class="tarjeta-oscura revelar demora-2">
+          <p class="etiqueta"><span class="material-symbols-rounded">block</span> Servicios derivados o próximamente</p>
+          <h2>Si no realizo ese servicio, te aviso.</h2>
+          <ul>
+            <li>Microsoldadura avanzada.</li>
+            <li>Reparación profunda de placas mojadas.</li>
+            <li>Liberaciones ilegales o equipos sin titularidad verificable.</li>
+            <li>iCloud, cuentas o bloqueos de seguridad sin documentación válida.</li>
+            <li>Venta de repuestos sueltos sin instalación.</li>
+            <li>Software avanzado fuera del alcance básico.</li>
+          </ul>
+          <p>Si el equipo requiere algo que no realizo, te aviso y puedo orientarte con colegas que sí hacen ese servicio.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion marcas" id="marcas">
+      <div class="contenedor grilla-marcas-wrap">
+        <div class="encabezado-seccion alineado-izquierda revelar">
+          <p class="etiqueta"><span class="material-symbols-rounded">devices</span> Marcas</p>
+          <h2>Trabajo varias marcas según diagnóstico y disponibilidad de repuestos.</h2>
+          <p>Samsung, Xiaomi, Apple, Huawei, Motorola y otras marcas se revisan según modelo, falla y disponibilidad.</p>
+          <small>Las marcas se muestran como referencia de compatibilidad. Cellsavers no es servicio técnico oficial de estas marcas.</small>
+        </div>
+        <div class="grilla-marcas revelar demora-1">
+          <article><img src="assets/brands/samsung.jpg" alt="Samsung" /><span>Samsung</span></article>
+          <article><img src="assets/brands/xiaomi.png" alt="Xiaomi" /><span>Xiaomi</span></article>
+          <article><img src="assets/brands/apple.png" alt="Apple" /><span>Apple</span></article>
+          <article><img src="assets/brands/huawei.jpg" alt="Huawei" /><span>Huawei</span></article>
+          <article><img src="assets/brands/motorola.jpg" alt="Motorola" /><span>Motorola</span></article>
+          <article class="otra-marca"><span class="material-symbols-rounded">more_horiz</span><b>Otras marcas</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion preguntas" id="preguntas">
+      <div class="contenedor estrecho">
+        <div class="encabezado-seccion revelar">
+          <p class="etiqueta"><span class="material-symbols-rounded">help</span> Preguntas frecuentes</p>
+          <h2>Dudas comunes antes de escribir.</h2>
+        </div>
+        <div class="lista-preguntas revelar demora-1">
+          <details>
+            <summary>¿El diagnóstico por WhatsApp es definitivo?</summary>
+            <p>No. Sirve para orientar. El diagnóstico final depende de la revisión real del equipo.</p>
+          </details>
+          <details>
+            <summary>¿Puedo enviar fotos o videos?</summary>
+            <p>Sí. Es lo ideal. Ayuda a entender la falla y preparar una cotización más cercana.</p>
+          </details>
+          <details>
+            <summary>¿Los precios son finales?</summary>
+            <p>No. Son orientativos. El costo final depende del modelo, repuesto, calidad elegida y estado real del celular.</p>
+          </details>
+          <details>
+            <summary>¿La garantía cubre cualquier daño?</summary>
+            <p>No. La garantía cubre el servicio realizado bajo condiciones claras. No cubre golpes, humedad, manipulación posterior ni fallas externas al trabajo.</p>
+          </details>
+          <details>
+            <summary>¿Hacés delivery?</summary>
+            <p>Sí, se puede coordinar según la zona y el tipo de servicio.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion llamada-final" id="contacto">
+      <div class="contenedor tarjeta-contacto revelar">
+        <div>
+          <p class="etiqueta"><span class="material-symbols-rounded">contact_phone</span> Contacto</p>
+          <h2>¿Tu celular falló? No adivines. Consultá primero.</h2>
+          <p>Enviá el caso por WhatsApp y recibí una orientación clara antes de decidir la reparación.</p>
+          <ul>
+            <li><span class="material-symbols-rounded">call</span> WhatsApp: 0993 514 779</li>
+            <li><span class="material-symbols-rounded">schedule</span> Lunes a sábado · 24/6 por WhatsApp</li>
+            <li><span class="material-symbols-rounded">location_on</span> Capiatá/Kennedy · San Lorenzo/Barcequillo</li>
+          </ul>
+        </div>
+        <a class="boton primario efecto-magnetico" href="https://wa.me/595993514779?text=Hola%20Cellsavers%2C%20quiero%20consultar%20por%20mi%20celular" target="_blank" rel="noopener">
+          <img src="assets/icons/whatsapp-green.png" alt="WhatsApp" />
+          WhatsApp directo
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor grilla-pie">
+      <div class="marca-pie">
+        <img src="assets/img/logo.jpg" alt="Cellsavers" />
+        <h3>Cellsavers</h3>
+        <p>Interpretando tus ganas de conectarte!</p>
+        <div class="enlaces-sociales">
+          <a href="https://wa.me/595993514779?text=Hola%20Cellsavers%2C%20quiero%20consultar" target="_blank" rel="noopener" aria-label="WhatsApp Cellsavers"><img src="assets/icons/whatsapp-green.png" alt="" /> WhatsApp</a>
+          <a href="https://www.facebook.com/cellsaverspy" target="_blank" rel="noopener" aria-label="Facebook Cellsavers"><img src="assets/icons/facebook.png" alt="" /> Facebook</a>
+        </div>
+      </div>
+
+      <div class="columna-pie">
+        <h4>Secciones</h4>
+        <a href="#inicio"><span class="material-symbols-rounded">home</span> Inicio</a>
+        <a href="#servicios"><span class="material-symbols-rounded">construction</span> Servicios</a>
+        <a href="#diagnostico"><span class="material-symbols-rounded">assignment</span> Diagnóstico</a>
+        <a href="#garantia"><span class="material-symbols-rounded">workspace_premium</span> Garantía</a>
+        <a href="#contacto"><span class="material-symbols-rounded">support_agent</span> Contacto</a>
+      </div>
+
+      <div class="columna-pie">
+        <h4>Soporte</h4>
+        <a href="#preguntas"><span class="material-symbols-rounded">help</span> Preguntas frecuentes</a>
+        <a href="#marcas"><span class="material-symbols-rounded">devices</span> Marcas</a>
+        <a href="#proceso"><span class="material-symbols-rounded">route</span> Proceso</a>
+        <a href="https://wa.me/595993514779?text=Hola%20Cellsavers%2C%20quiero%20pedir%20diagn%C3%B3stico" target="_blank" rel="noopener"><span class="material-symbols-rounded">forum</span> WhatsApp</a>
+      </div>
+
+      <div class="columna-pie legal">
+        <h4>Legal externo</h4>
+        <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener"><span class="material-symbols-rounded">gavel</span> Privacidad WhatsApp</a>
+        <a href="https://www.whatsapp.com/legal/terms-of-service" target="_blank" rel="noopener"><span class="material-symbols-rounded">policy</span> Términos WhatsApp</a>
+        <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener"><span class="material-symbols-rounded">shield_lock</span> Privacidad Facebook</a>
+        <a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener"><span class="material-symbols-rounded">public</span> Privacidad Google</a>
+      </div>
+    </div>
+    <div class="contenedor pie-inferior">
+      <p>© <span id="anioActual"></span> Cellsavers Servicio Técnico. Sitio listo para GitHub Pages.</p>
+      <a href="#inicio">Volver arriba <span class="material-symbols-rounded">north</span></a>
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante efecto-magnetico" href="https://wa.me/595993514779?text=Hola%20Cellsavers%2C%20quiero%20pedir%20diagn%C3%B3stico" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+    <img src="assets/icons/whatsapp-green.png" alt="WhatsApp" />
+  </a>
+
+  <script src="funciones.js"></script>
+</body>
+</html>
